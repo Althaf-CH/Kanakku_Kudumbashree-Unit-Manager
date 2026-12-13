@@ -1,0 +1,14 @@
+target/
+data/*.db
+data/*.db-journal
+backups/*
+!backups/.gitkeep
+!data/.gitkeep
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.log
+.DS_Store
